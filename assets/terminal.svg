@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal de Felipenor</title>
+  <desc id="desc">Programador web, criador de conteúdo e streamer VTuber.</desc>
+  <style>
+    text { font-family: Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: no-preference) {
+      .entry { animation: appear 360ms ease-out both; }
+      .identity { animation-delay: 280ms; }
+      .command { animation-delay: 680ms; }
+      .projects { animation-delay: 960ms; }
+      .cursor { animation: blink 1s step-end infinite; }
+    }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="878" height="298" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
+  <path d="M19 2H861Q878 2 878 19V48H2V19Q2 2 19 2Z" fill="#17263B"/>
+  <path d="M2 48H878" stroke="#36506B"/>
+  <circle cx="24" cy="25" r="5" fill="#FB7185"/>
+  <circle cx="42" cy="25" r="5" fill="#FBBF24"/>
+  <circle cx="60" cy="25" r="5" fill="#5EEAD4"/>
+  <text x="440" y="30" text-anchor="middle" fill="#B4C5DA" font-size="16">felipenor@github — terminal</text>
+  <g font-size="21" fill="#E2E8F0">
+    <text x="34" y="88" class="entry"><tspan fill="#5EEAD4">~ $</tspan> whoami</text>
+    <g class="entry identity">
+      <text x="34" y="132" font-size="39" font-weight="bold" fill="#F8FAFC">Felipenor</text>
+      <text x="34" y="166" fill="#A5D8FF">Programador web · Criador de conteúdo · VTuber</text>
+    </g>
+    <text x="34" y="208" class="entry command"><tspan fill="#5EEAD4">~ $</tspan> ls projetos/</text>
+    <g class="entry projects">
+      <text x="34" y="240" fill="#FDE68A">FreelancerJob  ShadowLurk  FollowUp</text>
+      <text x="34" y="274" fill="#5EEAD4">~ $</text>
+      <rect x="84" y="257" width="11" height="19" rx="1" fill="#5EEAD4" class="cursor"/>
+    </g>
+  </g>
+</svg>
