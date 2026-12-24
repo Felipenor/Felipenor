@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Terminal de Felipenor — programador web, criador de conteúdo e streamer VTuber" width="100%">
+  <img src="./assets/terminal.svg" alt="Terminal de Felipenor — Programador Full Stack, criador de conteúdo e streamer VTuber" width="100%">
 </p>
 
 <p align="center">
@@ -10,11 +10,11 @@
 
 ## 👋 Sobre mim
 
-Sou programador web, blogueiro e criador de conteúdo. Aqui reúno os sites, apps e plugins que desenvolvo. Também produzo conteúdo no YouTube e faço lives como VTuber na Twitch.
+Sou o Felipenor, Programador Full Stack, blogueiro e criador de conteúdo. Desenvolvo sites, apps e plugins e reúno meus projetos aqui no GitHub. Fora do código, produzo conteúdo no YouTube e faço lives como VTuber na Twitch.
 
 ```yaml
 felipenor:
-  atuação: [programação web, criação de conteúdo, lives como VTuber]
+  atuação: [desenvolvimento full stack, criação de conteúdo, lives como VTuber]
   linguagens: [Python, C++, Java, JavaScript, PHP, TypeScript, C#]
   marcação: HTML5
   web: [React, WordPress]
