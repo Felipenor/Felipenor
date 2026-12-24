@@ -67,10 +67,10 @@ Participação por volume de código nos meus repositórios públicos próprios.
 | JavaScript | 1,31% | 2 |
 <!-- linguagens:fim -->
 
-## 🟩 Blocos de contribuições
+## 🐍 Cobrinha das contribuições
 
 <p align="center">
   <a href="https://github.com/Felipenor#js-contribution-activity">
-    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=c6c7647e70e6" alt="Blocos animados caindo sobre os dias com contribuições públicas de Felipenor" width="100%">
+    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=12d7947be073" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
   </a>
 </p>
