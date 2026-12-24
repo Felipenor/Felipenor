@@ -19,7 +19,7 @@ felipenor:
   marcação: HTML5
   web: [React, WordPress]
   mobile: React Native
-  sistema: Linux
+  sistema: Linux e Windows
 ```
 
 ## 🧰 Tecnologias
