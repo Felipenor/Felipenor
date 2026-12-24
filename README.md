@@ -1,6 +1,6 @@
-<h1 align="center">Oi, eu sou o Felipenor 👋</h1>
-
-<p align="center">Programador web, criador de conteúdo e streamer VTuber</p>
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Terminal de Felipenor — programador web, criador de conteúdo e streamer VTuber" width="100%">
+</p>
 
 <p align="center">
   <a href="https://www.youtube.com/@Felipenor"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white"></a>
