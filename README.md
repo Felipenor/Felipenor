@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://portifoliodofelipenor.netlify.app/" target="_blank" rel="noopener noreferrer"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge"></a>
+  <a href="https://portifoliodofelipenor.netlify.app" target="_blank"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-0E7490?style=for-the-badge"></a>
   <a href="https://www.youtube.com/@Felipenor"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a href="https://www.twitch.tv/felipenor"><img alt="Twitch" src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white"></a>
   <a href="https://linkbio.co/felipenor"><img alt="Meus links" src="https://img.shields.io/badge/Meus%20links-0E7490?style=for-the-badge"></a>
