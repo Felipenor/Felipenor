@@ -8,18 +8,50 @@
   <a href="https://linkbio.co/felipenor"><img alt="Meus links" src="https://img.shields.io/badge/Meus%20links-0E7490?style=for-the-badge"></a>
 </p>
 
-## Sobre mim
+## 👋 Sobre mim
 
-Sou programador web, blogueiro e criador de conteúdo. Por aqui você encontra os sites, apps e plugins que desenvolvo. Também produzo conteúdo no YouTube e faço lives como VTuber na Twitch.
+Sou programador web, blogueiro e criador de conteúdo. Aqui reúno os sites, apps e plugins que desenvolvo. Também produzo conteúdo no YouTube e faço lives como VTuber na Twitch.
 
-## Projetos em destaque
+```yaml
+felipenor:
+  atuação: [programação web, criação de conteúdo, lives como VTuber]
+  linguagens: [Python, C++, Java, JavaScript, PHP, TypeScript, C#]
+  marcação: HTML5
+  web: [React, WordPress]
+  mobile: React Native
+  sistema: Linux
+```
 
-| Projeto | O que você encontra |
-| --- | --- |
-| [Pix Checkout para Mercado Pago](https://github.com/Felipenor/felipenor-pix-checkout-for-mercado-pago) | Plugin WordPress para aceitar pagamentos via Pix do Mercado Pago. |
-| [FreelancerJob App](https://github.com/Felipenor/freelancerjobapp) | App Android do FreelancerJob. |
-| [Página de vendas](https://felipenor.github.io/paginadevendas/) | Página publicada no GitHub Pages. |
+## 🧰 Tecnologias
 
-## Tecnologias
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,js,html,php&theme=dark" alt="Python, C++, Java, JavaScript, HTML5 e PHP">
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,ts,cs,wordpress,react&theme=dark" alt="Linux, TypeScript, C#, WordPress e React">
+</p>
 
-![HTML, WordPress e GitHub](https://skillicons.dev/icons?i=html,wordpress,github&theme=dark)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+## 🚀 Sites e projetos em destaque
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://freelancerjob.fun">FreelancerJob</a></strong><br>Site do FreelancerJob.</td>
+    <td width="50%" valign="top"><strong><a href="https://www.habbnor.fun">Habbnor</a></strong><br>Site do Habbnor.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://habbobluehost.epizy.com">Habbo Blue Host</a></strong><br>Site de hospedagem para servidores Habbo.</td>
+    <td width="50%" valign="top"><strong><a href="https://abre.ai/consoledevideogame">Console de Videogame</a></strong><br>Página do projeto Console de Videogame.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/Felipenor/ShadowLurk">ShadowLurk</a></strong><br>Código do ShadowLurk no GitHub.</td>
+    <td width="50%" valign="top"><strong><a href="https://felipenor.github.io/followup/">FollowUp</a></strong><br>Projeto FollowUp publicado no GitHub Pages.</td>
+  </tr>
+</table>
+
+## 📦 Outros projetos
+
+- [Pix Checkout para Mercado Pago](https://github.com/Felipenor/felipenor-pix-checkout-for-mercado-pago) — plugin WordPress para pagamentos via Pix do Mercado Pago.
+- [FreelancerJob App](https://github.com/Felipenor/freelancerjobapp) — app Android do FreelancerJob.
+- [Página de vendas](https://felipenor.github.io/paginadevendas/) — página publicada no GitHub Pages.
