@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" aria-labelledby="title desc">
   <title id="title">Terminal animado de Felipenor</title>
-  <desc id="desc">Apresentação de Felipenor com texto sendo digitado e um painel com código fictício rolando.</desc>
+  <desc id="desc">Apresentação de Felipenor, Programador Full Stack e VTuber, com texto sendo digitado e um painel com código fictício rolando.</desc>
   <defs>
     <clipPath id="console-window"><rect x="486" y="50" width="392" height="254" rx="8"/></clipPath>
   </defs>
@@ -40,25 +40,27 @@
   <text x="85" y="31" fill="#C4D1E3" font-size="16">felipenor@github</text>
   <text x="505" y="31" fill="#C4D1E3" font-size="16">terminal</text>
   <text x="34" y="96" fill="#A5D8FF" font-size="22">Oi, eu sou o Felipenor</text>
-  <g fill="#F8FAFC" font-size="31" font-weight="bold">
-    <g class="phrase first" style="--delay:0s;--steps:15;--end:270px">
-      <g class="typed"><text x="34" y="153" textLength="270" lengthAdjust="spacingAndGlyphs">Programador web</text></g>
-      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+  <text x="34" y="139" fill="#F8FAFC" font-size="33" font-weight="bold">Programador Full Stack</text>
+  <text x="34" y="172" fill="#B4C5DA" font-size="18">Criador de conteúdo, blogueiro e VTuber</text>
+  <g fill="#5EEAD4" font-size="26" font-weight="bold">
+    <g class="phrase first" style="--delay:0s;--steps:17;--end:306px">
+      <g class="typed"><text x="34" y="228" textLength="306" lengthAdjust="spacingAndGlyphs">Crio sites e apps</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="203" width="3" height="29" rx="1" fill="#5EEAD4"/></g>
     </g>
     <g class="phrase" style="--delay:5s;--steps:19;--end:342px">
-      <g class="typed"><text x="34" y="153" textLength="342" lengthAdjust="spacingAndGlyphs">Criador de conteúdo</text></g>
-      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+      <g class="typed"><text x="34" y="228" textLength="342" lengthAdjust="spacingAndGlyphs">Criador de conteúdo</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="203" width="3" height="29" rx="1" fill="#5EEAD4"/></g>
     </g>
     <g class="phrase" style="--delay:10s;--steps:15;--end:270px">
-      <g class="typed"><text x="34" y="153" textLength="270" lengthAdjust="spacingAndGlyphs">Streamer VTuber</text></g>
-      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+      <g class="typed"><text x="34" y="228" textLength="270" lengthAdjust="spacingAndGlyphs">Streamer VTuber</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="203" width="3" height="29" rx="1" fill="#5EEAD4"/></g>
     </g>
-    <g class="phrase" style="--delay:15s;--steps:17;--end:306px">
-      <g class="typed"><text x="34" y="153" textLength="306" lengthAdjust="spacingAndGlyphs">Faço sites e apps</text></g>
-      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+    <g class="phrase" style="--delay:15s;--steps:18;--end:324px">
+      <g class="typed"><text x="34" y="228" textLength="324" lengthAdjust="spacingAndGlyphs">Desenvolvo plugins</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="203" width="3" height="29" rx="1" fill="#5EEAD4"/></g>
     </g>
   </g>
-  <text x="34" y="213" fill="#94A9C4" font-size="16">GitHub · YouTube · Twitch</text>
+  <text x="34" y="269" fill="#94A9C4" font-size="16">GitHub · YouTube · Twitch</text>
   <g clip-path="url(#console-window)" font-size="16">
     <g class="feed">
       <text x="505" y="77" fill="#5EEAD4">$ node workspace.mjs</text>
