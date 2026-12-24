@@ -49,7 +49,7 @@ def draw_blocks():
     svg, period_count = re.subn(r"Felipenor · [^<]+", f"Felipenor · {period}", svg)
     draw = f'<g clip-path="url(#board)">\n<g fill="{COLORS[0]}">\n'
     draw += "\n".join(cells) + "\n</g>\n" + "\n".join(blocks) + "\n</g>"
-    svg, draw_count = re.subn(r'<g clip-path="url\(#board\)">[\s\S]*?\n</g>\n</g>', draw, svg)
+    svg, draw_count = re.subn(r'<g clip-path="url\(#board\)">[\s\S]*?(?=\n<text x="29" y="288")', draw, svg)
     if period_count != 1 or draw_count != 1:
         raise ValueError("Estrutura inesperada no SVG de contribuições")
     return svg
