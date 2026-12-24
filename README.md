@@ -35,6 +35,8 @@ felipenor:
 
 ## 🚀 Sites e projetos em destaque
 
+<p align="center"><a href="https://freelancerjob.fun">FreelancerJob</a> | <a href="https://github.com/Felipenor/ShadowLurk">ShadowLurk</a> | <a href="https://felipenor.github.io/followup/">FollowUp</a> | <a href="https://habbobluehost.epizy.com">Habbo Blue Host</a> | <a href="https://www.habbnor.fun">Habbnor Hotel</a></p>
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top"><strong><a href="https://freelancerjob.fun">FreelancerJob</a></strong><br>Site do FreelancerJob.</td>
