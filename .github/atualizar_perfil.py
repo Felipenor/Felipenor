@@ -102,7 +102,7 @@ text {{ font-family: Consolas, "Liberation Mono", monospace; }}
 }}
 </style>
 <rect x="1" y="1" width="858" height="244" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
-<text x="29" y="43" font-size="24" font-weight="bold" fill="#F8FAFC">Cobrinha das contribuições</text>
+<text x="29" y="43" font-size="24" font-weight="bold" fill="#F8FAFC">Atividade no GitHub</text>
 <text x="29" y="71" font-size="15" fill="#A5D8FF">Felipenor · {period}</text>
 {grid}
 <g class="snake">
@@ -155,11 +155,10 @@ def main():
     if "<!-- linguagens:inicio -->" in readme:
         readme = re.sub(r"<!-- linguagens:inicio -->[\s\S]*?<!-- linguagens:fim -->", lambda _: table, readme)
     else:
-        heading = "## 🟩 Blocos de contribuições"
+        heading = "## 📊 GitHub em números"
         if heading not in readme:
             raise ValueError("Seção de contribuições não encontrada")
         readme = readme.replace(heading, f"{table}\n\n{heading}", 1)
-    readme = readme.replace("## 🟩 Blocos de contribuições", "## 🐍 Cobrinha das contribuições")
     readme = readme.replace("Blocos animados caindo sobre os dias com contribuições públicas de Felipenor", "Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor")
     SVG.write_text(svg, encoding="utf-8")
     README.write_text(readme, encoding="utf-8")
