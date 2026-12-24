@@ -67,7 +67,12 @@ Participação por volume de código nos meus repositórios públicos próprios.
 | JavaScript | 1,31% | 2 |
 <!-- linguagens:fim -->
 
-## 🐍 Cobrinha das contribuições
+## 📊 GitHub em números
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Felipenor&amp;show_icons=true&amp;theme=dracula&amp;hide_border=true" alt="Estatísticas de Felipenor no GitHub">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipenor&amp;layout=compact&amp;theme=dracula&amp;hide_border=true" alt="Linguagens mais usadas nos repositórios de Felipenor">
+</p>
 
 <p align="center">
   <a href="https://github.com/Felipenor#js-contribution-activity">
