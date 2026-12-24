@@ -58,10 +58,22 @@ felipenor:
 - [FreelancerJob App](https://github.com/Felipenor/freelancerjobapp) — app Android do FreelancerJob.
 - [Página de vendas](https://felipenor.github.io/paginadevendas/) — página publicada no GitHub Pages.
 
+<!-- linguagens:inicio -->
+## 📊 Linguagens nos meus projetos
+
+Participação por volume de código nos meus repositórios públicos próprios. Atualização diária pelo GitHub Actions.
+
+| Linguagem | % do código | Repositórios |
+| --- | ---: | ---: |
+| HTML | 94,86% | 36 |
+| CSS | 3,83% | 2 |
+| JavaScript | 1,31% | 2 |
+<!-- linguagens:fim -->
+
 ## 🟩 Blocos de contribuições
 
 <p align="center">
   <a href="https://github.com/Felipenor#js-contribution-activity">
-    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/d702c174a450d42f52a75fc4da0e08c7ea6be3af/assets/contribution-blocks.svg" alt="Blocos animados caindo sobre os dias com contribuições públicas de Felipenor" width="100%">
+    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=c6c7647e70e6" alt="Blocos animados caindo sobre os dias com contribuições públicas de Felipenor" width="100%">
   </a>
 </p>
