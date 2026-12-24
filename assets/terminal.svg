@@ -1,36 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-labelledby="title desc">
-  <title id="title">Terminal de Felipenor</title>
-  <desc id="desc">Programador web, criador de conteúdo e streamer VTuber.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="306" viewBox="0 0 880 306" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal animado de Felipenor</title>
+  <desc id="desc">Apresentação de Felipenor com texto sendo digitado e um painel com código fictício rolando.</desc>
+  <defs>
+    <clipPath id="console-window"><rect x="486" y="50" width="392" height="254" rx="8"/></clipPath>
+  </defs>
   <style>
     text { font-family: Consolas, "Liberation Mono", monospace; }
+    .phrase { opacity: 0; }
+    .first { opacity: 1; }
+    .caret-track { display: none; }
     @media (prefers-reduced-motion: no-preference) {
-      .entry { animation: appear 360ms ease-out both; }
-      .identity { animation-delay: 280ms; }
-      .command { animation-delay: 680ms; }
-      .projects { animation-delay: 960ms; }
-      .cursor { animation: blink 1s step-end infinite; }
+      .phrase { animation: active 20s step-end var(--delay) infinite; }
+      .first { opacity: 0; }
+      .typed { clip-path: inset(0 100% 0 0); animation: type 20s steps(var(--steps), end) var(--delay) infinite; }
+      .caret-track { display: inline; animation: track 20s steps(var(--steps), end) var(--delay) infinite; }
+      .caret { animation: blink 900ms step-end infinite; }
+      .feed { animation: scroll 13s linear infinite; }
     }
-    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes active { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes type {
+      0% { clip-path: inset(0 100% 0 0); }
+      9%, 18% { clip-path: inset(0 0 0 0); }
+      24%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+    @keyframes track {
+      0% { transform: translateX(0); }
+      9%, 18% { transform: translateX(var(--end)); }
+      24%, 100% { transform: translateX(0); }
+    }
     @keyframes blink { 50% { opacity: 0; } }
+    @keyframes scroll { to { transform: translateY(-230px); } }
   </style>
-  <rect x="1" y="1" width="878" height="298" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
-  <path d="M19 2H861Q878 2 878 19V48H2V19Q2 2 19 2Z" fill="#17263B"/>
-  <path d="M2 48H878" stroke="#36506B"/>
+  <rect x="1" y="1" width="878" height="304" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
+  <path d="M19 2H861Q878 2 878 19V49H2V19Q2 2 19 2Z" fill="#17263B"/>
+  <path d="M2 49H878M486 2V304" stroke="#36506B"/>
   <circle cx="24" cy="25" r="5" fill="#FB7185"/>
   <circle cx="42" cy="25" r="5" fill="#FBBF24"/>
   <circle cx="60" cy="25" r="5" fill="#5EEAD4"/>
-  <text x="440" y="30" text-anchor="middle" fill="#B4C5DA" font-size="16">felipenor@github — terminal</text>
-  <g font-size="21" fill="#E2E8F0">
-    <text x="34" y="88" class="entry"><tspan fill="#5EEAD4">~ $</tspan> whoami</text>
-    <g class="entry identity">
-      <text x="34" y="132" font-size="39" font-weight="bold" fill="#F8FAFC">Felipenor</text>
-      <text x="34" y="166" fill="#A5D8FF">Programador web · Criador de conteúdo · VTuber</text>
+  <text x="85" y="31" fill="#C4D1E3" font-size="16">felipenor@github</text>
+  <text x="505" y="31" fill="#C4D1E3" font-size="16">terminal</text>
+  <text x="34" y="96" fill="#A5D8FF" font-size="22">Oi, eu sou o Felipenor</text>
+  <g fill="#F8FAFC" font-size="31" font-weight="bold">
+    <g class="phrase first" style="--delay:0s;--steps:15;--end:270px">
+      <g class="typed"><text x="34" y="153" textLength="270" lengthAdjust="spacingAndGlyphs">Programador web</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
     </g>
-    <text x="34" y="208" class="entry command"><tspan fill="#5EEAD4">~ $</tspan> ls projetos/</text>
-    <g class="entry projects">
-      <text x="34" y="240" fill="#FDE68A">FreelancerJob  ShadowLurk  FollowUp</text>
-      <text x="34" y="274" fill="#5EEAD4">~ $</text>
-      <rect x="84" y="257" width="11" height="19" rx="1" fill="#5EEAD4" class="cursor"/>
+    <g class="phrase" style="--delay:5s;--steps:19;--end:342px">
+      <g class="typed"><text x="34" y="153" textLength="342" lengthAdjust="spacingAndGlyphs">Criador de conteúdo</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+    </g>
+    <g class="phrase" style="--delay:10s;--steps:15;--end:270px">
+      <g class="typed"><text x="34" y="153" textLength="270" lengthAdjust="spacingAndGlyphs">Streamer VTuber</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+    </g>
+    <g class="phrase" style="--delay:15s;--steps:17;--end:306px">
+      <g class="typed"><text x="34" y="153" textLength="306" lengthAdjust="spacingAndGlyphs">Faço sites e apps</text></g>
+      <g class="caret-track"><rect class="caret" x="36" y="124" width="3" height="34" rx="1" fill="#5EEAD4"/></g>
+    </g>
+  </g>
+  <text x="34" y="213" fill="#94A9C4" font-size="16">GitHub · YouTube · Twitch</text>
+  <g clip-path="url(#console-window)" font-size="16">
+    <g class="feed">
+      <text x="505" y="77" fill="#5EEAD4">$ node workspace.mjs</text>
+      <text x="505" y="100" fill="#C4B5FD">const projeto = 'ShadowLurk';</text>
+      <text x="505" y="123" fill="#A5D8FF">const fila = ['site', 'app'];</text>
+      <text x="505" y="146" fill="#94A9C4">→ organizando arquivos…</text>
+      <text x="505" y="169" fill="#C4B5FD">import { render } from './ui';</text>
+      <text x="505" y="192" fill="#A5D8FF">const rotas = ['/home', '/app'];</text>
+      <text x="505" y="215" fill="#94A9C4">→ montando interface…</text>
+      <text x="505" y="238" fill="#FDE68A">render({ projeto, rotas });</text>
+      <text x="505" y="261" fill="#86EFAC">✔ alterações carregadas</text>
+      <text x="505" y="284" fill="#5EEAD4">$ aguardando próxima edição…</text>
+      <text x="505" y="307" fill="#5EEAD4">$ node workspace.mjs</text>
+      <text x="505" y="330" fill="#C4B5FD">const projeto = 'ShadowLurk';</text>
+      <text x="505" y="353" fill="#A5D8FF">const fila = ['site', 'app'];</text>
+      <text x="505" y="376" fill="#94A9C4">→ organizando arquivos…</text>
+      <text x="505" y="399" fill="#C4B5FD">import { render } from './ui';</text>
+      <text x="505" y="422" fill="#A5D8FF">const rotas = ['/home', '/app'];</text>
+      <text x="505" y="445" fill="#94A9C4">→ montando interface…</text>
+      <text x="505" y="468" fill="#FDE68A">render({ projeto, rotas });</text>
+      <text x="505" y="491" fill="#86EFAC">✔ alterações carregadas</text>
+      <text x="505" y="514" fill="#5EEAD4">$ aguardando próxima edição…</text>
     </g>
   </g>
 </svg>
