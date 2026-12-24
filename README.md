@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/5bf654fb75a7479fd31f9020a13e5ce4ca2e292f/assets/terminal.svg" alt="Terminal de Felipenor — Programador Full Stack, criador de conteúdo e streamer VTuber" width="100%">
+  <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/08b61a49d26a3d20d63a9a4c5612189024cf405e/assets/terminal.svg" alt="Terminal de Felipenor — Programador Full Stack, criador de conteúdo e streamer VTuber" width="100%">
 </p>
 
 <p align="center">
@@ -8,6 +8,8 @@
   <a href="https://www.twitch.tv/felipenor"><img alt="Twitch" src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white"></a>
   <a href="https://linkbio.co/felipenor"><img alt="Meus links" src="https://img.shields.io/badge/Meus%20links-0E7490?style=for-the-badge"></a>
 </p>
+
+<p align="center"><sub>Para abrir em outra guia, segure <kbd>Ctrl</kbd> e clique no link, ou clique com o botão direito e escolha <strong>Abrir link em nova guia</strong>.</sub></p>
 
 ## 👋 Sobre mim
 
