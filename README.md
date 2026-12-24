@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/08b61a49d26a3d20d63a9a4c5612189024cf405e/assets/terminal.svg" alt="Terminal de Felipenor — Programador Full Stack, criador de conteúdo e streamer VTuber" width="100%">
+  <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/0b49c1498aec9a8afc208c689d89887c7108f1a0/assets/terminal.svg" alt="Terminal de Felipenor — Programador Full Stack, criador de conteúdo e streamer VTuber" width="100%">
 </p>
 
 <p align="center">
