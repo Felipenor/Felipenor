@@ -9,7 +9,7 @@ text { font-family: Consolas, "Liberation Mono", monospace; }
 }
 </style>
 <rect x="1" y="1" width="858" height="244" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
-<text x="29" y="43" font-size="24" font-weight="bold" fill="#F8FAFC">Cobrinha das contribuições</text>
+<text x="29" y="43" font-size="24" font-weight="bold" fill="#F8FAFC">Atividade no GitHub</text>
 <text x="29" y="71" font-size="15" fill="#A5D8FF">Felipenor · 21/12/2025 a 24/12/2026</text>
 <rect x="29" y="101" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="29" y="116" width="12" height="12" rx="2" fill="#172638"/>
@@ -384,7 +384,7 @@ text { font-family: Consolas, "Liberation Mono", monospace; }
 <rect x="794" y="101" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="794" y="101" width="12" height="12" rx="2" class="food" fill="#2bb994"><animate class="motion" attributeName="opacity" dur="15.47s" repeatCount="indefinite" calcMode="discrete" values="1;0;0" keyTimes="0;0.94000;1"/></rect>
 <rect x="794" y="116" width="12" height="12" rx="2" fill="#172638"/>
-<rect x="794" y="116" width="12" height="12" rx="2" class="food" fill="#17886b"><animate class="motion" attributeName="opacity" dur="15.47s" repeatCount="indefinite" calcMode="discrete" values="1;0;0" keyTimes="0;0.93011;1"/></rect>
+<rect x="794" y="116" width="12" height="12" rx="2" class="food" fill="#2bb994"><animate class="motion" attributeName="opacity" dur="15.47s" repeatCount="indefinite" calcMode="discrete" values="1;0;0" keyTimes="0;0.93011;1"/></rect>
 <rect x="794" y="131" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="794" y="146" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="794" y="161" width="12" height="12" rx="2" fill="#172638"/>
