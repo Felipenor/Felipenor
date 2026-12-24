@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://portifoliodofelipenor.netlify.app/" target="_blank" rel="noopener noreferrer"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-2563EB?style=for-the-badge"></a>
   <a href="https://www.youtube.com/@Felipenor"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a href="https://www.twitch.tv/felipenor"><img alt="Twitch" src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white"></a>
   <a href="https://linkbio.co/felipenor"><img alt="Meus links" src="https://img.shields.io/badge/Meus%20links-0E7490?style=for-the-badge"></a>
@@ -37,8 +38,7 @@ felipenor:
 <table width="100%">
   <tr>
     <td colspan="2">
-      <a href="https://github.com/Felipenor/felipenor-pix-checkout-for-mercado-pago"><img src="https://i.ytimg.com/vi/41bkG4qX6qw/hqdefault.jpg" alt="Miniatura do tutorial do plugin Pix Checkout para Mercado Pago" width="420"></a><br>
-      <strong><a href="https://github.com/Felipenor/felipenor-pix-checkout-for-mercado-pago">Pix Checkout para Mercado Pago</a></strong><br>
+      <strong><a href="https://felipenor.github.io/felipenor-pix-checkout-for-mercado-pago/">Pix Checkout para Mercado Pago</a></strong><br>
       Plugin WordPress para receber pagamentos via Pix do Mercado Pago.
     </td>
   </tr>
