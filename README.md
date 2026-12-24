@@ -57,3 +57,11 @@ felipenor:
 - [Pix Checkout para Mercado Pago](https://github.com/Felipenor/felipenor-pix-checkout-for-mercado-pago) — plugin WordPress para pagamentos via Pix do Mercado Pago.
 - [FreelancerJob App](https://github.com/Felipenor/freelancerjobapp) — app Android do FreelancerJob.
 - [Página de vendas](https://felipenor.github.io/paginadevendas/) — página publicada no GitHub Pages.
+
+## 🟩 Blocos de contribuições
+
+<p align="center">
+  <a href="https://github.com/Felipenor#js-contribution-activity">
+    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/d702c174a450d42f52a75fc4da0e08c7ea6be3af/assets/contribution-blocks.svg" alt="Blocos animados caindo sobre os dias com contribuições públicas de Felipenor" width="100%">
+  </a>
+</p>
