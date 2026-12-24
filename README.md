@@ -15,8 +15,8 @@ Sou o Felipenor, Programador Full Stack, blogueiro e criador de conteúdo. Desen
 ```yaml
 felipenor:
   atuação: [desenvolvimento full stack, criação de conteúdo, lives como VTuber]
-  tecnologias: [Python, C++, Java, JavaScript, HTML5, PHP, Linux, TypeScript, C#, WordPress, React Native, React]
-  também uso: Windows
+  tecnologias: [Python, C++, Java, JavaScript, HTML5, PHP, TypeScript, C#, WordPress, React Native, React]
+  sistemas: Windows e Linux
 ```
 
 ## 🧰 Tecnologias
