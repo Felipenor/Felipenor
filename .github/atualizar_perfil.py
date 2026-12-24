@@ -22,7 +22,7 @@ def fetch(url):
         return response.read().decode("utf-8")
 
 
-def draw_blocks():
+def draw_snake():
     html = fetch(f"https://github.com/users/{USER}/contributions")
     entries = re.findall(
         r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*id="contribution-day-component-(\d+)-(\d+)"[^>]*data-level="([0-4])"',
@@ -30,29 +30,87 @@ def draw_blocks():
     )
     if len(entries) < 350:
         raise ValueError("Gráfico de contribuições incompleto")
+
+    activity = {(int(column), int(row)): int(level) for _, row, column, level in entries}
+    remaining = {cell for cell, level in activity.items() if level}
+    route = [(0, 0)]
+    while remaining:
+        x, y = route[-1]
+        target_x, target_y = min(remaining, key=lambda cell: (abs(cell[0] - x) + abs(cell[1] - y), cell))
+        for target in ((target_x, y), (target_x, target_y)):
+            while route[-1] != target:
+                x, y = route[-1]
+                x += (target[0] > x) - (target[0] < x)
+                y += (target[1] > y) - (target[1] < y)
+                route.append((x, y))
+                remaining.discard((x, y))
+        remaining.discard((target_x, target_y))
+
+    def center(cell):
+        x, y = cell
+        return 35 + 15 * x, 107 + 15 * y
+
+    visited = {}
+    commands = []
+    for index, cell in enumerate(route):
+        visited.setdefault(cell, index)
+        x, y = center(cell)
+        commands.append(f"{'L' if index else 'M'}{x},{y}")
+
+    path = " ".join(commands)
+    steps = len(route) - 1
+    duration = max(12, min(36, steps * 0.17))
     cells = []
-    blocks = []
-    for _, row, column, level in sorted(entries, key=lambda entry: entry[0]):
-        x = 29 + 15 * int(column)
-        y = 168 + 15 * int(row)
-        shape = f'x="{x}" y="{y}" width="12" height="12" rx="2"'
-        cells.append(f"<rect {shape}/>")
-        if int(level):
-            delay = (len(blocks) * 73) % 4300 / 1000
-            blocks.append(
-                f'<rect class="drop" style="--delay:{delay}s;--travel:{y - 52}px" '
-                f'{shape} fill="{COLORS[int(level)]}"/>'
+    for cell, level in sorted(activity.items()):
+        x, y = center(cell)
+        shape = f'<rect x="{x-6}" y="{y-6}" width="12" height="12" rx="2"'
+        cells.append(f'{shape} fill="{COLORS[0]}"/>')
+        if level:
+            progress = visited[cell] / steps if steps else 0
+            freeze = min(0.99999, max(0.00001, 0.04 + progress * 0.9))
+            cells.append(
+                f'{shape} class="food" fill="{COLORS[level]}">'
+                f'<animate class="motion" attributeName="opacity" dur="{duration}s" repeatCount="indefinite" '
+                f'calcMode="discrete" values="1;0;0" keyTimes="0;{freeze:.5f};1"/></rect>'
             )
+
+    snake = []
+    if steps:
+        for segment in range(5, -1, -1):
+            delay = duration * 0.9 * segment / steps
+            radius = 6 if segment == 0 else 5
+            color = "#FDE68A" if segment == 0 else "#C4B5FD"
+            snake.append(
+                f'<circle r="{radius}" fill="{color}">'
+                f'<animateMotion class="motion" begin="{delay:.4f}s" dur="{duration}s" repeatCount="indefinite" '
+                f'path="{path}" origin="default" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.04;0.94;1"/>'
+                '</circle>'
+            )
+
     dates = sorted(entry[0] for entry in entries)
     period = " a ".join(date.fromisoformat(day).strftime("%d/%m/%Y") for day in (dates[0], dates[-1]))
-    svg = SVG.read_text(encoding="utf-8")
-    svg, period_count = re.subn(r"Felipenor · [^<]+", f"Felipenor · {period}", svg)
-    draw = f'<g clip-path="url(#board)">\n<g fill="{COLORS[0]}">\n'
-    draw += "\n".join(cells) + "\n</g>\n" + "\n".join(blocks) + "\n</g>"
-    svg, draw_count = re.subn(r'<g clip-path="url\(#board\)">[\s\S]*?(?=\n<text x="29" y="288")', draw, svg)
-    if period_count != 1 or draw_count != 1:
-        raise ValueError("Estrutura inesperada no SVG de contribuições")
-    return svg
+    grid = "\n".join(cells)
+    body = "\n".join(snake)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="246" viewBox="0 0 860 246" role="img" aria-labelledby="title description">
+<title id="title">Cobrinha das contribuições de Felipenor</title>
+<desc id="description">Uma cobrinha percorre a grade e come os quadrados coloridos dos dias com atividade pública.</desc>
+<style>
+text {{ font-family: Consolas, "Liberation Mono", monospace; }}
+@media (prefers-reduced-motion: reduce) {{
+  .snake {{ display: none; }}
+  .food {{ opacity: 1 !important; }}
+}}
+</style>
+<rect x="1" y="1" width="858" height="244" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
+<text x="29" y="43" font-size="24" font-weight="bold" fill="#F8FAFC">Cobrinha das contribuições</text>
+<text x="29" y="71" font-size="15" fill="#A5D8FF">Felipenor · {period}</text>
+{grid}
+<g class="snake">
+{body}
+</g>
+<text x="29" y="225" font-size="13" fill="#B4C5DA">Atividade pública no GitHub</text>
+</svg>
+"""
 
 
 def language_table():
@@ -86,7 +144,7 @@ def language_table():
 
 
 def main():
-    svg = draw_blocks()
+    svg = draw_snake()
     marker = hashlib.sha256(svg.encode("utf-8")).hexdigest()[:12]
     readme = README.read_text(encoding="utf-8")
     image = f"https://raw.githubusercontent.com/{USER}/{USER}/main/{SVG.as_posix()}?v={marker}"
@@ -101,6 +159,8 @@ def main():
         if heading not in readme:
             raise ValueError("Seção de contribuições não encontrada")
         readme = readme.replace(heading, f"{table}\n\n{heading}", 1)
+    readme = readme.replace("## 🟩 Blocos de contribuições", "## 🐍 Cobrinha das contribuições")
+    readme = readme.replace("Blocos animados caindo sobre os dias com contribuições públicas de Felipenor", "Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor")
     SVG.write_text(svg, encoding="utf-8")
     README.write_text(readme, encoding="utf-8")
 
