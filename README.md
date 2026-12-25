@@ -84,6 +84,6 @@ Participação por volume de código nos meus repositórios públicos próprios.
 
 <p align="center">
   <a href="https://github.com/Felipenor#js-contribution-activity">
-    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=511c67b25078" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
+    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=d82bd3a6c6d2" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
   </a>
 </p>
