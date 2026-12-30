@@ -70,9 +70,10 @@ Participação por volume de código nos meus repositórios públicos próprios.
 
 | Linguagem | % do código | Repositórios |
 | --- | ---: | ---: |
-| HTML | 94,86% | 36 |
-| CSS | 3,83% | 2 |
-| JavaScript | 1,31% | 2 |
+| HTML | 93,54% | 37 |
+| CSS | 3,69% | 2 |
+| PowerShell | 1,51% | 1 |
+| JavaScript | 1,26% | 2 |
 <!-- linguagens:fim -->
 
 ## 📊 GitHub em números
@@ -84,6 +85,6 @@ Participação por volume de código nos meus repositórios públicos próprios.
 
 <p align="center">
   <a href="https://github.com/Felipenor#js-contribution-activity">
-    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=c01fb1224edd" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
+    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=bb543f13fd42" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
   </a>
 </p>
