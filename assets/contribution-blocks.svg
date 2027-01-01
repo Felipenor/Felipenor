@@ -10,7 +10,7 @@ text { font-family: Consolas, "Liberation Mono", monospace; }
 </style>
 <rect x="1" y="1" width="858" height="244" rx="18" fill="#0D1626" stroke="#36506B" stroke-width="2"/>
 <text x="29" y="43" font-size="24" font-weight="bold" fill="#F8FAFC">Atividade no GitHub</text>
-<text x="29" y="71" font-size="15" fill="#A5D8FF">Felipenor · 28/12/2025 a 31/12/2026</text>
+<text x="29" y="71" font-size="15" fill="#A5D8FF">Felipenor · 28/12/2025 a 01/01/2027</text>
 <rect x="29" y="101" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="29" y="116" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="29" y="131" width="12" height="12" rx="2" fill="#172638"/>
@@ -402,6 +402,7 @@ text { font-family: Consolas, "Liberation Mono", monospace; }
 <rect x="809" y="146" width="12" height="12" rx="2" fill="#172638"/>
 <rect x="809" y="146" width="12" height="12" rx="2" class="food" fill="#125849"><animate class="motion" attributeName="opacity" dur="15.81s" repeatCount="indefinite" calcMode="discrete" values="1;0;0" keyTimes="0;0.88194;1"/></rect>
 <rect x="809" y="161" width="12" height="12" rx="2" fill="#172638"/>
+<rect x="809" y="176" width="12" height="12" rx="2" fill="#172638"/>
 <g class="snake">
 <circle r="5" fill="#C4B5FD"><animateMotion class="motion" begin="0.7650s" dur="15.81s" repeatCount="indefinite" path="M35,107 L50,107 L65,107 L65,122 L65,137 L65,152 L65,167 L65,182 L80,182 L95,182 L110,182 L125,182 L140,182 L155,182 L170,182 L185,182 L200,182 L215,182 L230,182 L245,182 L260,182 L260,167 L260,152 L260,137 L275,137 L290,137 L305,137 L320,137 L335,137 L335,152 L350,152 L350,137 L350,122 L365,122 L380,122 L395,122 L410,122 L425,122 L440,122 L455,122 L455,137 L455,152 L455,167 L455,182 L470,182 L485,182 L500,182 L515,182 L515,197 L500,197 L485,197 L485,182 L485,167 L485,152 L485,137 L485,122 L485,107 L500,107 L515,107 L530,107 L545,107 L560,107 L575,107 L590,107 L605,107 L620,107 L635,107 L650,107 L665,107 L680,107 L695,107 L710,107 L725,107 L725,122 L725,137 L725,152 L725,167 L740,167 L755,167 L770,167 L770,182 L770,197 L785,197 L785,182 L800,182 L800,167 L815,167 L815,152 L815,137 L815,122 L815,107 L800,107 L785,107 L785,122" origin="default" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.04;0.94;1"/></circle>
 <circle r="5" fill="#C4B5FD"><animateMotion class="motion" begin="0.6120s" dur="15.81s" repeatCount="indefinite" path="M35,107 L50,107 L65,107 L65,122 L65,137 L65,152 L65,167 L65,182 L80,182 L95,182 L110,182 L125,182 L140,182 L155,182 L170,182 L185,182 L200,182 L215,182 L230,182 L245,182 L260,182 L260,167 L260,152 L260,137 L275,137 L290,137 L305,137 L320,137 L335,137 L335,152 L350,152 L350,137 L350,122 L365,122 L380,122 L395,122 L410,122 L425,122 L440,122 L455,122 L455,137 L455,152 L455,167 L455,182 L470,182 L485,182 L500,182 L515,182 L515,197 L500,197 L485,197 L485,182 L485,167 L485,152 L485,137 L485,122 L485,107 L500,107 L515,107 L530,107 L545,107 L560,107 L575,107 L590,107 L605,107 L620,107 L635,107 L650,107 L665,107 L680,107 L695,107 L710,107 L725,107 L725,122 L725,137 L725,152 L725,167 L740,167 L755,167 L770,167 L770,182 L770,197 L785,197 L785,182 L800,182 L800,167 L815,167 L815,152 L815,137 L815,122 L815,107 L800,107 L785,107 L785,122" origin="default" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.04;0.94;1"/></circle>
