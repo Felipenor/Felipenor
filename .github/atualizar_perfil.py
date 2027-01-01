@@ -132,7 +132,7 @@ def language_table():
     lines = [
         "## 📊 Linguagens nos meus projetos",
         "",
-        "Participação por volume de código nos meus repositórios públicos próprios. Atualização diária pelo GitHub Actions.",
+        f"Participação por volume de código nos meus repositórios públicos próprios. Atualização diária pelo GitHub Actions. Última atualização (UTC): {date.today().strftime('%d/%m/%Y')}.",
         "",
         "| Linguagem | % do código | Repositórios |",
         "| --- | ---: | ---: |",
