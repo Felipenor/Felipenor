@@ -66,7 +66,7 @@ felipenor:
 <!-- linguagens:inicio -->
 ## 📊 Linguagens nos meus projetos
 
-Participação por volume de código nos meus repositórios públicos próprios. Atualização diária pelo GitHub Actions.
+Participação por volume de código nos meus repositórios públicos próprios. Atualização diária pelo GitHub Actions. Última atualização (UTC): 01/01/2027.
 
 | Linguagem | % do código | Repositórios |
 | --- | ---: | ---: |
@@ -80,6 +80,6 @@ Participação por volume de código nos meus repositórios públicos próprios.
 
 <p align="center">
   <a href="https://github.com/Felipenor#js-contribution-activity">
-    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=0e8d93308bf5" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
+    <img src="https://raw.githubusercontent.com/Felipenor/Felipenor/main/assets/contribution-blocks.svg?v=d6efcae6f0c7" alt="Cobrinha animada comendo os quadrados das contribuições públicas de Felipenor" width="100%">
   </a>
 </p>
